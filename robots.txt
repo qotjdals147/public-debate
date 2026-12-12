@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://appfac-public-debate.pages.dev/sitemap.xml
